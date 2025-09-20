@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google IT Support Certificate</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="/dist/styles.css" rel="stylesheet">
+<link rel="shortcut icon" href="/img/icon.png" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="script.js">
+  <script src="https://kit.fontawesome.com/743eb61e0a.js" crossorigin="anonymous"></script>
+
+</head>
+<body class="bg-white text-gray-800">
+  <!-- Navbar -->
+  <header class="flex justify-between items-center px-12 py-4 shadow-sm">
+    <div class="flex items-center">
+      <img src="/img/c4u full logo_2022 1 (1).png" alt="logo" class="rounded-full w-[150px]">
+    </div>
+    <nav class="hidden md:flex space-x-8 font-medium">
+      <a href="#" class="hover:text-red-500">Home</a>
+      <a href="#" class="hover:text-red-500">About Us</a>
+      <a href="#" class="text-red-500">Upskill</a>
+      <a href="#" class="hover:text-red-500">Contact us</a>
+    </nav>
+    <div class="flex items-center space-x-4">
+      <!-- Register Interest Button -->
+      <button class="bg-red-500 text-white px-4 py-2 rounded-full hover:bg-red-600 flex items-center gap-2">
+        Register Interest
+      </button>
+
+      <!-- Dark Mode Toggle -->
+      <button id="theme-toggle" class="p-2 rounded-full border hover:bg-gray-200 hover:text-white dark:hover:bg-gray-700">
+        <i id="theme-icon" class="fas fa-moon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="flex flex-col md:flex-row items-center px-6 py-8 md:px-20 ">
+    <!-- Left Content -->
+    <div class="flex-1 space-y-6  ">
+      <p class="uppercase text-sm font-bold">Discover - Interact - Engage</p>
+      <h1 class="text-4xl md:text-5xl font-bold">Google <br><span class="text-red-500 ">IT Support <br> </span> Certificate</h1>
+      <p class="text-gray-600 ">This is your path to a career in IT. In this program, you'll learn in-demand skills with no degree or experience required.</p>
+
+      <!-- Stats -->
+      <div class="flex space-x-9 md:grid-cols-3 gap-6 font-bold text-green-400">
+        <div><span class="text-2xl">438</span><br><span class="text-gray-600 text-sm">Videos</span></div>
+        <div><span class="text-2xl">151</span><br><span class="text-gray-600 text-sm">Readings</span></div>
+        <div><span class="text-2xl">108</span><br><span class="text-gray-600 text-sm">Quizzes</span></div>
+        <div><span class="text-2xl">24</span><br><span class="text-gray-600 text-sm">Exercises</span></div>
+        <div><span class="text-2xl">4</span><br><span class="text-gray-600 text-sm">Assignments</span></div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="space-x-4 flex">
+        <button class="bg-red-500 text-white px-6 py-2 rounded-md hover:bg-red-600">Sign up</button>
+        <button class="border border-gray-400 px-6 py-2 rounded-md hover:bg-gray-200">Learn more</button>
+      </div>
+    </div>
+
+
+    <!-- Right Image -->
+    <div class="flex-1 mt-4 md:mt-0 flex justify-center">
+      <div class="relative">
+        <img src="/img/university-students-using-laptops-and-digital-tabl-2022-03-07-23-57-44-utc 1.png" alt="Student" class="w-[400px] rounded-full border-4 border-gray-200">
+        <!-- circles -->
+        <span class="absolute top-10 right-6 w-12 h-12 bg-green-500 rounded-full"></span>
+        <span class="absolute top-10 left-0 w-6 h-6 bg-red-500 rounded-full"></span>
+        <span class="absolute bottom-16 right-8 w-5 h-5 bg-blue-500 rounded-full"></span>
+        <span class="absolute left-8 top-[300px] right-4 w-12 h-12 bg-orange-400 rounded-full"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partner Logos -->
+  <section class="bg-gray-50 text-center mt-8">
+    
+    <div class="flex justify-around items-center border-2 bg-gray-100 py-2">
+        <p class="text-lg font-medium border-r-2">Pave your path to career success by <br> gaining a professional Google <br> certificate with the support of C4U</p>
+      <img src="/img/Google.png" class="border-r-2" alt="Google">
+      <img src="/img/Work & Pensions.png" class="border-r-2"  alt="DWP">
+      <img src="/img/c4u full logo_2022 1 (1).png" class="border-r-2" alt="Creatives For You">
+    </div>
+  </section>
+
+
+<!-- Learning Section -->
+<section class="px-6 md:px-20 py-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- What you will learn -->
+<div class="bg-white rounded-2xl shadow-md p-6 space-y-4">
+<h2 class="text-xl font-semibold mb-4">What you will learn</h2>
+<hr>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class=" flex items-center justify-center bg-red-200  rounded-full">✔</span>
+<p>Gain skills required to succeed in an entry-level IT job</p>
+</li>
+<li class="flex items-start space-x-3">
+<span class="flex items-center justify-center bg-red-200 rounded-full">✔</span>
+<p>Learn to perform day-to-day IT support tasks including computer assembly, wireless networking, installing programs, and customer service</p>
+</li>
+<li class="flex items-start space-x-3">
+<span class=" flex items-center justify-center bg-red-200 rounded-full">✔</span>
+<p>Learn how to provide end-to-end customer support, ranging from identifying problems to troubleshooting and debugging</p>
+</li>
+<li class="flex items-start space-x-3">
+<span class=" flex items-center justify-center bg-red-200 text-red-500 rounded-full">✔</span>
+<p>Learn to use systems including Linux, Domain Name Systems, Command-Line Interface, and Binary Code</p>
+</li>
+</ul>
+</div>
+
+
+<!-- Skills you will gain -->
+<div class="bg-white rounded-2xl shadow-md p-6 space-y-4">
+    <img src="/img/IT_social 1.png" alt="">
+    <hr class="red-500">
+<h2 class="text-xl font-semibold mb-4">Skills you will gain</h2>
+<div class="flex flex-wrap gap-3">
+<span class="px-3 py-1 border border-red-400  rounded-full text-sm">Debugging</span>
+<span class="px-3 py-1 border border-red-400  rounded-full text-sm">Customer Service</span>
+<span class="px-3 py-1 border border-red-400  rounded-full text-sm">Customer Support</span>
+<span class="px-3 py-1 border border-red-400  rounded-full text-sm">Domain Name System (DNS)</span>
+<span class="px-3 py-1 border border-red-400  rounded-full text-sm">Network Model</span>
+<span class="px-3 py-1 border border-red-400  rounded-full text-sm">Linux</span>
+<span class="px-3 py-1 border border-red-400  rounded-full text-sm">Encryption Algorithms</span>
+<span class="px-3 py-1 border border-red-400 
+rounded-full text-sm">Network Protocols</span>
+<span class="px-3 py-1 border border-red-400 
+rounded-full text-sm">IPv4</span>
+<span class="px-3 py-1 border border-red-400 
+ rounded-full text-sm">Troubleshooting</span>
+<span class="px-3 py-1 border border-red-400 
+ rounded-full text-sm">Binary Code</span>
+<span class="px-3 py-1 border border-red-400 
+ rounded-full text-sm">Cloud Computing</span>
+</div>
+</div>
+</section>  
+
+
+<!-- Jobs Section -->
+<section class="px-6 md:px-20 pb-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Jobs -->
+<div class="bg-white rounded-2xl shadow-md p-6">
+<h2 class="text-xl font-semibold mb-4">Jobs Associated with Certificate</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-y-3">
+<p class="flex items-center space-x-2"><span class="w-6 h-6 bg-red-100 rounded-full">➜</span><span>Database administrator</span></p>
+<p class="flex items-center space-x-2"><span class="w-6 h-6 bg-red-100 rounded-full">➜</span><span>Help desk technician</span></p>
+<p class="flex items-center space-x-2"><span class="w-6 h-6 bg-red-100 rounded-full">➜</span><span>Tech support specialist</span></p>
+<p class="flex items-center space-x-2"><span class="w-6 h-6 bg-red-100 rounded-full">➜</span><span>IT support specialist</span></p>
+<p class="flex items-center space-x-2"><span class="w-6 h-6 bg-red-100 rounded-full">➜</span><span>IT specialist</span></p>
+<p class="flex items-center space-x-2"><span class="w-6 h-6 bg-red-100 rounded-full">➜</span><span>IT technician</span></p>
+<p class="flex items-center space-x-2"><span class="w-6 h-6 bg-red-100 rounded-full">➜</span><span>Systems analyst</span></p>
+<p class="flex items-center space-x-2"><span class="w-6 h-6 bg-red-100 rounded-full">➜</span><span>Computer user specialist</span></p>
+<p class="flex items-center space-x-2"><span class="w-6 h-6 bg-red-100 rounded-full">➜</span><span>Network engineer</span></p>
+<p class="flex items-center space-x-2"><span class="w-6 h-6 bg-red-100 rounded-full">➜</span><span>IT assistant</span></p>
+</div>
+</div>
+
+
+<!-- Illustration -->
+<div class="bg-white rounded-2xl shadow-md p-6 flex items-center justify-center">
+<img src="/img/IT Support 1.png" alt="Learning Illustration" class="">
+</div>
+</section>
+
+
+<!-- COURSE 1 -->
+
+
+<!--  Professional Certificate -->
+
+
+<section class="px-6 md:px-20 py-10 text-center relative">
+<h2 class="text-2xl md:text-3xl font-bold mb-6">There are 5 Courses in this Professional Certificate</h2>
+<!-- Tabs -->
+<div class="flex flex-wrap justify-center gap-4">
+<button class="bg-green-500 text-white px-6 py-2 rounded-full font-medium">COURSE 1</button>
+<button class="bg-white border px-6 py-2 rounded-full hover:bg-gray-100">COURSE 2</button>
+<button class="bg-white border px-6 py-2 rounded-full hover:bg-gray-100">COURSE 3</button>
+<button class="bg-white border px-6 py-2 rounded-full hover:bg-gray-100">COURSE 4</button>
+<button class="bg-white border px-6 py-2 rounded-full hover:bg-gray-100">COURSE 5</button>
+</div>
+<!-- Ribbon Icon -->
+<div class="absolute  top-4 right-6 md:right-20">
+<img src="/img/Group 238902.png" alt="Ribbon Badge" class="w-20 md:relative md:w-[200px]">
+</div>
+</section>
+<hr>
+
+
+<!-- Course Content -->
+<section class="px-6 md:px-20 py-10 grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Left Card -->
+<div class="bg-gray-800 text-white rounded-2xl p-6 flex flex-col justify-between">
+<div class="space-y-10">
+<h3 class="text-lg font-semibold text-green-400 mb-4">Course 1</h3>
+<h2 class="text-2xl font-bold mb-4">Technical Support Fundamentals</h2>
+<div class="flex items-center space-x-2 text-sm mb-4">
+<span class="text-green-400">132,471 ratings</span>
+<span class="text-yellow-400">★★★★☆</span>
+<span>4.8</span>
+</div>
+<div class="flex space-x-9 justify-center">
+<button class="bg-red-500 px-4 py-2 rounded-md text-sm font-medium">Sign Up</button>
+<button class="bg-white text-gray-900 px-6 py-2 rounded-md text-sm font-medium">Next</button>
+</div>
+</div>
+<p class="text-xs mt-6 text-gray-300">When you complete all courses, you'll earn a shareable career certificate from Google to include in your LinkedIn profile and resume.</p>
+</div>
+
+
+<!-- Right Content -->
+<div class="lg:col-span-2 bg-white rounded-2xl shadow-md p-6 space-y-6">
+<!-- About -->
+<div>
+<h3 class="font-semibold text-red-500 mb-2">About this course</h3>
+<p class="text-sm text-gray-600 leading-relaxed">This course is the first of a series that aims to prepare you for a role as an entry-level IT Support Specialist. In this course, you'll be introduced to the world of Information Technology, or IT. You'll learn about the different facets of Information Technology, like computer hardware, the Internet, computer software, troubleshooting, and customer service. This course covers a wide variety of topics in IT that are designed to give you an overview of what's to come in this certificate program.</p>
+</div>
+
+
+<!-- What you will learn -->
+<div>
+<h3 class="font-semibold text-red-500 mb-4">What you will learn</h3>
+<ul class="space-y-3 text-sm text-gray-700">
+<li class="flex items-start space-x-2"><span class="text-red-500">✔</span><p>Understand how the binary system works</p></li>
+<li class="flex items-start space-x-2"><span class="text-red-500">✔</span><p>Learn how applications are created and how they work under the hood of a computer</p></li>
+<li class="flex items-start space-x-2"><span class="text-red-500">✔</span><p>Utilize common problem-solving methodologies and soft skills in an IT setting</p></li>
+<li class="flex items-start space-x-2"><span class="text-red-500">✔</span><p>Assemble a computer from scratch</p></li>
+<li class="flex items-start space-x-2"><span class="text-red-500">✔</span><p>Choose and install an operating system on a computer</p></li>
+<li class="flex items-start space-x-2"><span class="text-red-500">✔</span><p>Understand what the Internet is, how it works, and its impact in the modern world</p></li>
+</ul>
+</div>
+
+
+<!-- Skills -->
+<div>
+<h3 class="font-semibold text-red-500 mb-4">Skills you will gain</h3>
+<div class="flex flex-wrap gap-3 text-sm">
+<span class="px-3 py-1 border border-red-400  rounded-full">Binary Code</span>
+<span class="px-3 py-1 border border-red-400  rounded-full">Troubleshooting</span>
+<span class="px-3 py-1 border border-red-400  rounded-full">Customer Support</span>
+<span class="px-3 py-1 border border-red-400  rounded-full">Linux</span>
+</div>
+</div>
+
+
+<!-- Information -->
+<div>
+<h3 class="font-semibold text-red-500 mb-4">Information</h3>
+<ul class="space-y-2 text-sm text-gray-700">
+<li>✔ Flexible deadlines</li>
+<li>✔ Shareable Certificate</li>
+<li>✔ 100% online</li>
+<li>✔ Beginner Level</li>
+<li>✔ Approx. 20 hours to complete</li>
+</ul>
+</div>
+</div>
+</section>
+
+
+
+
+
+
+<!-- Course 2 -->
+
+
+
+
+
+<section class="px-6 md:px-20 py-10 grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Left Card -->
+<div class="bg-gray-800 text-white rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<h3 class="text-lg font-semibold text-green-400 mb-4">Course 2</h3>
+<h2 class="text-2xl font-bold mb-4">The Bits and Bytes of Computer Networking</h2>
+<div class="flex items-center space-x-2 text-sm mb-4">
+<span class="text-green-400">37,998 ratings</span>
+<span class="text-yellow-400">★★★★★</span>
+<span>4.7</span>
+</div>
+<div class="flex space-x-9 justify-center py-6">
+<button class="bg-red-500 px-4 py-2 rounded-md text-sm font-medium">Sign Up</button>
+<button class="bg-white text-gray-900 px-4 py-2 rounded-md text-sm font-medium">Next</button>
+</div>
+</div>
+<p class="text-xs mt-6 text-gray-300">When you complete all of the courses in the program, you’ll earn a Certificate to share with your professional network as well as unlock access to career support resources to help you kickstart your new career.</p>
+</div>
+
+
+<!-- Right Content -->
+<div class="lg:col-span-2 bg-white rounded-2xl shadow-md p-6 space-y-6">
+<!-- About -->
+<div>
+<h3 class="font-semibold text-red-500 mb-2">About this course</h3>
+<p class="text-sm text-gray-600 leading-relaxed">This course is designed to provide a full overview of computer networking. We’ll cover everything from the fundamentals of modern networking technologies and protocols to an overview of the cloud to practical applications and network troubleshooting.</p>
+</div>
+
+
+<!-- What you will learn -->
+<div>
+<h3 class="font-semibold text-red-500 mb-4">What you will learn</h3>
+<ul class="space-y-3 text-sm text-gray-700">
+<li class="flex items-start space-x-2 "><span class="h-6 w-6 bg-red-200 rounded-full">✔</span><p>Describe computer networks in terms of a five-layer model</p></li>
+<li class="flex items-start space-x-2"><span class="h-6 w-6 bg-red-200 rounded-full">✔</span><p>Understand all of the standard protocols involved with TCP/IP communications</p></li>
+<li class="flex items-start space-x-2"><span class="h-6 w-6 bg-red-200 rounded-full">✔</span><p>Grasp powerful network troubleshooting tools and techniques</p></li>
+<li class="flex items-start space-x-2"><span class="h-6 w-6 bg-red-200 rounded-full">✔</span><p>Learn network services like DNS and DHCP that help make computer networks run</p></li>
+<li class="flex items-start space-x-2"><span class="h-6 w-6 bg-red-200 rounded-full">✔</span><p>Understand cloud computing, everything as a service, and cloud storage</p></li>
+</ul>
+</div>
+
+
+<!-- Skills -->
+<div>
+<h3 class="font-semibold text-red-500 mb-4">Skills you will gain</h3>
+<div class="flex flex-wrap gap-3 text-sm">
+<span class="px-3 py-1 border border-red-400  rounded-full">Domain Name System (DNS)</span>
+<span class="px-3 py-1 border border-red-400  rounded-full">IPv4</span>
+<span class="px-3 py-1 border border-red-400  rounded-full">Network Model</span>
+<span class="px-3 py-1 border border-red-400  rounded-full">Troubleshooting</span>
+</div>
+</div>
+
+
+<!-- Information -->
+<div>
+<h3 class="font-semibold text-red-500 mb-4">Information</h3>
+<ul class="space-y-2 text-sm text-gray-700">
+<li>✔ Flexible deadlines</li>
+<li>✔ Shareable Certificate</li>
+<li>✔ 100% online</li>
+<li>✔ Beginner Level</li>
+<li>✔ Approx. 25 hours to complete</li>
+</ul>
+</div>
+</div>
+</section>
+
+
+
+
+
+
+
+<!-- Course 3 -->
+
+
+
+
+
+<div class="max-w-7xl mx-auto px-8 py-10">
+<!-- Main Container -->
+<div class="flex flex-col lg:flex-row gap-6">
+<!-- Left Card -->
+<div class="bg-gray-800 text-white p-6 rounded-lg w-full lg:w-1/3 flex flex-col justify-between">
+<div>
+<h3 class="text-sm text-green-400 mb-2">Course 3</h3>
+<h2 class="text-2xl font-bold leading-snug mb-6">Operating <br> Systems and <br> You: Becoming <br> a Power User</h2>
+<p class="text-green-400 text-lg font-semibold mb-1">22,045 ratings</p>
+<p class="text-yellow-400 text-lg font-bold mb-6">★★★★★ 4.7</p>
+<div class="flex gap-9 mb-6 justify-center">
+<button class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded">Sign Up</button>
+<button class="bg-white text-gray-900 hover:bg-gray-200 px-8 py-2 rounded">Next</button>
+</div>
+</div>
+<p class="text-sm text-gray-300 mt-6">
+When you complete all of the courses in the program, you’ll earn a Certificate to share with your professional network as well as unlock access to career support resources to help you kickstart your new career.
+</p>
+</div>
+
+
+<!-- Right Content -->
+<div class="bg-white p-6 rounded-lg shadow w-full lg:w-2/3">
+<!-- About Section -->
+<h3 class="text-lg font-semibold text-red-500 mb-2">About this course</h3>
+<p class="text-gray-700 mb-6">
+In this course -- through a combination of video lectures, demonstrations, and hands-on practice -- you’ll learn about the main components of an operating system and how to perform critical tasks like managing software and users, and configuring hardware.
+</p>
+
+
+<!-- What you will learn -->
+<h3 class="text-lg font-semibold text-red-500 mb-2">What you will learn</h3>
+<ul class="space-y-2 mb-6 text-gray-700">
+<li class="flex items-start"><span class="text-red-500 mr-2">✔</span> Navigate the Windows and Linux filesystems using a graphical user interface and command line interpreter</li>
+<li class="flex items-start"><span class="text-red-500 mr-2">✔</span> Set up users, groups, and permissions for account access</li>
+<li class="flex items-start"><span class="text-red-500 mr-2">✔</span> Install, configure, and remove software on the Windows and Linux operating systems</li>
+<li class="flex items-start"><span class="text-red-500 mr-2">✔</span> Configure disk partitions and filesystems</li>
+<li class="flex items-start"><span class="text-red-500 mr-2">✔</span> Understand how system processes work and how to manage them</li>
+<li class="flex items-start"><span class="text-red-500 mr-2">✔</span> Work with system logs and remote connection tools</li>
+</ul>
+
+
+<!-- Skills Section -->
+<h3 class="text-lg font-semibold text-red-500 mb-2">Skills you will gain</h3>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 border border-red-400 rounded-full text-sm">Powershell</span>
+<span class="px-3 py-1 border border-red-400 rounded-full text-sm">Linux File Systems</span>
+<span class="px-3 py-1 border border-red-400 rounded-full text-sm">Command-Line Interface</span>
+<span class="px-3 py-1 border border-red-400 rounded-full text-sm">Linux</span>
+</div>
+
+
+<!-- Information Section -->
+<h3 class="text-lg font-semibold text-red-500 mb-2">Information</h3>
+<ul class="space-y-2 text-gray-700">
+<li>• Flexible deadlines</li>
+<li>• Shareable Certificate</li>
+<li>• 100% online</li>
+<li>• Beginner Level</li>
+<li>• Approx. 31 hours to complete</li>
+</ul>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+<!-- Course 4 -->
+
+
+
+
+
+<div class="max-w-7xl mx-auto px-4 py-12">
+<!-- Main Container -->
+<div class="flex flex-col lg:flex-row gap-6">
+<!-- Left Sidebar -->
+<div class="bg-gray-900 text-white rounded-xl p-6 flex flex-col justify-between lg:w-1/3">
+<div>
+<h2 class="text-green-400 font-medium text-sm mb-2">Course 4</h2>
+<h1 class="text-2xl font-bold leading-snug mb-4">System Administration and IT Infrastructure Services</h1>
+<p class="text-green-400 font-medium">19,062 ratings</p>
+<p class="text-yellow-400 text-lg mb-6">★★★★★ <span class="text-white ml-2">4.7</span></p>
+<div class="flex justify-center gap-6 mb-6">
+<button class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg">Sign Up</button>
+<button class="bg-white text-gray-900 px-6 py-2 rounded-lg hover:bg-gray-100">Next</button>
+</div>
+</div>
+<p class="text-sm text-gray-300 mt-6">When you complete all of the courses in the program, you’ll earn a Certificate to share with your professional network as well as unlock access to career support resources to help you kickstart your new career.</p>
+</div>
+
+
+<!-- Right Content -->
+<div class="bg-white shadow rounded-xl p-8 lg:w-2/3">
+<h2 class="text-xl font-semibold text-orange-600 mb-4">About this course</h2>
+<p class="text-gray-700 mb-6 leading-relaxed">
+This course will transition you from working on a single computer to an entire fleet. Systems administration is the field of IT that’s responsible for maintaining reliable computers systems in a multi-user environment. In this course, you’ll learn about the infrastructure services that keep all organizations, big and small, up and running. We’ll deep dive on cloud so that you’ll understand everything from typical cloud infrastructure setups to how to manage cloud resources. You’ll also learn how to manage and configure servers and how to use industry tools to manage computers, user information, and user productivity. Finally, you’ll learn how to recover your organization’s IT infrastructure in the event of a disaster.
+</p>
+
+
+<!-- What you will learn -->
+<h3 class="text-lg font-semibold text-red-500 mb-3">What you will learn</h3>
+<ul class="space-y-3 mb-6">
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> Utilize best practices for choosing hardware, vendors, and services for your organization</li>
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> Understand how the most common infrastructure services that keep an organization running work, and how to manage infrastructure servers</li>
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> Understand how to make the most of the cloud for your organization</li>
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> Manage an organization’s computers and users using the directory services, Active Directory, and OpenLDAP</li>
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> Choose and install an operating system on a computer</li>
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> Backup your organization’s data and know how to recover your IT infrastructure in the case of a disaster</li>
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> Utilize systems administration knowledge to plan and improve processes for IT environments</li>
+</ul>
+
+
+<!-- Skills -->
+<h3 class="text-lg font-semibold text-red-500 mb-3">Skills you will gain</h3>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 border border-red-400 rounded-full text-sm text-gray-700">Directory Service</span>
+<span class="px-3 py-1 border border-red-400 rounded-full text-sm text-gray-700">Lightweight Directory Access Protocol (LDAP)</span>
+<span class="px-3 py-1 border border-red-400 rounded-full text-sm text-gray-700">Backup</span>
+</div>
+
+
+<!-- Information -->
+<h3 class="text-lg font-semibold text-red-500 mb-3">Information</h3>
+<ul class="list-disc list-inside space-y-2 text-gray-700">
+<li>Flexible deadlines</li>
+<li>Shareable Certificate</li>
+<li>100% online</li>
+<li>Beginner Level</li>
+<li>Approx. 24 hours to complete</li>
+</ul>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+<!-- Course 5 -->
+
+
+
+
+<div class="max-w-7xl mx-auto px-4 py-12">
+<!-- Main Container -->
+<div class="flex flex-col lg:flex-row gap-6">
+<!-- Left Sidebar -->
+<div class="bg-gray-900 text-white rounded-xl p-6 flex flex-col justify-between lg:w-1/3">
+<div>
+<h2 class="text-green-400 font-medium text-sm mb-2">Course 5</h2>
+<h1 class="text-2xl font-bold leading-snug mb-4">IT Security: Defense against the digital dark arts</h1>
+<p class="text-green-400 font-medium">16,121 ratings</p>
+<p class="text-yellow-400 text-lg mb-6">★★★★★ <span class="text-white ml-2">4.8</span></p>
+<div class="flex justify-center gap-6 mb-6">
+<button class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg">Sign Up</button>
+<button class="bg-white text-gray-900 px-6 py-2 rounded-lg hover:bg-gray-100">Next</button>
+</div>
+</div>
+<p class="text-sm text-gray-300 mt-6">When you complete all of the courses in the program, you’ll earn a Certificate to share with your professional network as well as unlock access to career support resources to help you kickstart your new career.</p>
+</div>
+
+
+<!-- Right Content -->
+<div class="bg-white shadow rounded-xl p-8 lg:w-2/3">
+<h2 class="text-xl font-semibold text-orange-600 mb-4">About this course</h2>
+<p class="text-gray-700 mb-6 leading-relaxed">
+This course covers a wide variety of IT security concepts, tools, and best practices. It introduces threats and attacks and the many ways they can show up. We’ll give you some background of encryption algorithms and how they’re used to safeguard data. Then, we’ll dive into the three As of information security: authentication, authorization, and accounting. We’ll also cover network security solutions, ranging from firewalls to WiFi encryption options. The course is rounded out by putting all these elements together into a multi-layered, in-depth security architecture, followed by recommendations on how to integrate a culture of security into your organization or team.
+</p>
+
+
+<!-- What you will learn -->
+<h3 class="text-lg font-semibold text-red-500 mb-3">What you will learn</h3>
+<ul class="space-y-3 mb-6">
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> How various encryption algorithms and techniques work as well as their benefits and limitations</li>
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> Various authentication systems and types</li>
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> The difference between authentication and authorization</li>
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> How to evaluate potential risks and recommend ways to reduce risk</li>
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> Best practices for securing a network</li>
+<li class="flex items-start gap-2"><span class="text-red-500">✔</span> How to help others to grasp security concepts and protect themselves</li>
+</ul>
+
+
+<!-- Skills -->
+<h3 class="text-lg font-semibold text-red-500 mb-3">Skills you will gain</h3>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 border border-red-400 rounded-full text-sm text-gray-700">Cybersecurity</span>
+<span class="px-3 py-1 border border-red-400 rounded-full text-sm text-gray-700">Wireless Security</span>
+<span class="px-3 py-1 border border-red-400 rounded-full text-sm text-gray-700">Cryptography</span>
+<span class="px-3 py-1 border border-red-400 rounded-full text-sm text-gray-700">Network Security</span>
+</div>
+
+
+<!-- Information -->
+<h3 class="text-lg font-semibold text-red-500 mb-3">Information</h3>
+<ul class="list-disc list-inside space-y-2 ">
+<li>Flexible deadlines</li>
+<li>Shareable Certificate</li>
+<li>100% online</li>
+<li>Beginner Level</li>
+<li>Approx. 24 hours to complete</li>
+</ul>
+</div>
+</div>
+</div>
+
+
+
+
+ <!-- Testimonial Section -->
+
+
+
+  <section class="relative bg-white">
+    <div class="relative w-full h-[400px] md:h-[450px] lg:h-[500px]">
+      <img src="/img/brooke-cagle-g1Kr4Ozfoac-unsplash 2.png"
+           alt="People working"
+           class="w-full h-full object-cover">
+      <div class="absolute inset-0 flex items-center justify-start p-6 md:p-12">
+        <div class="bg-white shadow-lg rounded-lg max-w-lg p-6">
+          <span class="text-6xl text-[#F9CCC7]">"</span>
+          <p class="text-lg font-bold mb-4">
+            I worked in retail and needed to make a change. The certificate is really designed for you to go at your own pace. This is something that anybody can do
+          </p>
+          <p class="text-[#F9CCC7] font-medium text-sm">
+            Daniel, IT Support Specialist at Central Community College and Google IT Support Certificate graduate
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="bg-white border-t">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 py-10 grid grid-cols-1 md:grid-cols-5 gap-8">
+      
+      <!-- Logo & Address -->
+      <div class="md:col-span-1">
+        <div class="flex items-center space-x-2 mb-4">
+          <img src="/img/c4u full logo_2022 1 (1).png" alt="Logo" class=" w-[150px] rounded-full">
+        </div>
+        <p class="text-sm">Level39<br>
+          One Canada Square,<br>
+          Canary Wharf,<br>
+          London,<br>
+          E14 5AB
+        </p>
+      </div>
+
+      <!-- Home Links -->
+      <div>
+        <h4 class="font-semibold mb-3">Home</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:underline">Collaborations</a></li>
+          <li><a href="#" class="hover:underline">Statistics</a></li>
+          <li><a href="#" class="hover:underline">How It Works</a></li>
+          <li><a href="#" class="hover:underline">Testimonials</a></li>
+        </ul>
+      </div>
+
+      <!-- About Us -->
+      <div>
+        <h4 class="font-semibold mb-3">About Us</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:underline">Who We Are</a></li>
+          <li><a href="#" class="hover:underline">Mission Statement</a></li>
+          <li><a href="#" class="hover:underline">Our Vision</a></li>
+          <li><a href="#" class="hover:underline">The Team</a></li>
+        </ul>
+      </div>
+
+      <!-- Upskill -->
+      <div>
+        <h4 class="font-semibold mb-3">Upskill</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:underline">IT Support</a></li>
+          <li><a href="#" class="hover:underline">Project Management</a></li>
+          <li><a href="#" class="hover:underline">Data Analysts</a></li>
+          <li><a href="#" class="hover:underline">UX Design</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Us -->
+      <div>
+        <h4 class="font-semibold mb-3">Contact Us</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:underline">Your message</a></li>
+          <li><a href="mailto:info@example.com" class="hover:underline">Email</a></li>
+          <li><a href="tel:+44123456789" class="hover:underline">Phone number</a></li>
+          <li><a href="#" class="hover:underline">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="border-t-2 text-center py-4 text-sm text-gray-500">
+      Copyright © 2022 Creatives For You LTD
+    </div>
+  </footer>
+
+</body>
+</html>
